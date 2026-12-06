@@ -1,5 +1,4 @@
--- [ LeakD ] Dеоbfuѕсаtеԁ Ԝіtһ LеaκD
--- [ Source ] https://leakd.fr
+-- [ Iminthekinggg ] Dеоbfuѕсаtеԁ Ԝіtһ Iminthekinggg bot
 
 local coreGui = game:GetService("CoreGui")
 local players = game:GetService("Players")
@@ -1361,4 +1360,4 @@ instance:Notify({
 print("[Zyn] Practice Basketball loaded")
 return true
 
--- https://leakd.fr
+-- deobf by iminthekinggg bot
